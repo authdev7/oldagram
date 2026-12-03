@@ -1,5 +1,30 @@
-html, body {
+*, 
+*::before,
+*::after {
+    box-sizing: border-box;
     margin: 0;
     padding: 0;
 }
 
+body {
+    width: 375px;
+    margin: 0 auto;
+}
+
+header {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #C6C6C6;
+}
+
+.avatar {
+    width: 2.125rem;
+    height: 2.125rem;
+    border-radius: 50%;
+}
+
+.logo {
+    width: 7.9375rem;
+}
