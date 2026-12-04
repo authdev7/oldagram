@@ -11,6 +11,7 @@ for (const post of posts) {
     const postImage = document.createElement("img");
     const comment = document.createElement("p");
     const likes = document.createElement("p");
+    const userInfoContainer = document.createElement("div");
 
     name.textContent = post.name;
     username.textContent = post.username;
@@ -22,8 +23,9 @@ for (const post of posts) {
 
     avatar.classList.add("avatar");
     postImage.classList.add("post-img")
+    userInfoContainer.classList.add("user-info-container")
 
-
-    postContainer.append(avatar, name, location, postImage,  likes, username, comment);
+    userInfoContainer.append(avatar, name, location);
+    postContainer.append( userInfoContainer, postImage,  likes, username, comment);
     postsContainer.appendChild(postContainer);
 }
