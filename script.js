@@ -2,7 +2,7 @@ import posts from './posts.js';
 
 const postsContainer = document.querySelector(".posts");
 
-for (const post of posts){
+for (const post of posts) {
     const postContainer = document.createElement("article");
     const name = document.createElement("h2");
     const username = document.createElement("p");
@@ -20,7 +20,10 @@ for (const post of posts){
     comment.textContent = post.comment;
     likes.textContent = post.likes;
 
+    avatar.classList.add("avatar");
+    postImage.classList.add("post-img")
 
-    postContainer.append(name, username, location, avatar, postImage, comment, likes);
+
+    postContainer.append(avatar, name, username, location, postImage, comment, likes);
     postsContainer.appendChild(postContainer);
 }
