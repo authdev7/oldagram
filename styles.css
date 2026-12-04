@@ -28,3 +28,12 @@ header {
 .logo {
     width: 7.9375rem;
 }
+
+main {
+    padding-top: 1.6rem;
+}
+
+.post-img {
+    width: 375px;
+    height: 375px;
+}
