@@ -24,6 +24,6 @@ for (const post of posts) {
     postImage.classList.add("post-img")
 
 
-    postContainer.append(avatar, name, username, location, postImage, comment, likes);
+    postContainer.append(avatar, name, location, postImage,  likes, username, comment);
     postsContainer.appendChild(postContainer);
 }
