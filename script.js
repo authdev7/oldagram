@@ -11,6 +11,9 @@ for (const post of posts) {
     const postImage = document.createElement("img");
     const comment = document.createElement("p");
     const likes = document.createElement("p");
+    const heartIcon  = document.createElement("i");
+    const commentIcon = document.createElement("i");
+    const shareIcon = document.createElement("i");
     const userInfoContainer = document.createElement("div");
 
     name.textContent = post.name;
@@ -22,10 +25,18 @@ for (const post of posts) {
     likes.textContent = post.likes;
 
     avatar.classList.add("avatar");
-    postImage.classList.add("post-img")
-    userInfoContainer.classList.add("user-info-container")
+    postImage.classList.add("post-img");
+    userInfoContainer.classList.add("user-info-container");
+    postContainer.classList.add("post");
+    heartIcon.classList.add("heart");
+    commentIcon.classList.add("comment");
+    shareIcon.classList.add("share");
 
+    heartIcon.classList.add("fa-regular", "fa-heart")
+    commentIcon.classList.add("fa-regular", "fa-comment")
+    shareIcon.classList.add("fa-regular", "fa-paper-plane")
     userInfoContainer.append(avatar, name, location);
-    postContainer.append( userInfoContainer, postImage,  likes, username, comment);
+    postContainer.append( userInfoContainer, postImage, heartIcon, commentIcon, shareIcon, likes, username, comment);
     postsContainer.appendChild(postContainer);
 }
+
