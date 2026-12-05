@@ -1,4 +1,4 @@
-*, 
+*,
 *::before,
 *::after {
     box-sizing: border-box;
@@ -34,10 +34,39 @@ header {
 }
 
 main {
-    padding-top: 1.6rem;
+    padding-top: 0.625rem;
 }
 
-.post-img {
+.post {
+
+}
+
+.user-info-container .avatar {
+    float: left;
+    margin-left: 3px;
+    margin-bottom: 11px;
+}
+
+.user-info-container h2 {
+    font-size: 0.8125rem;
+}
+
+.user-info-container address {
+    font-size: 0.75rem;
+}
+
+.user-info-container h2,
+.user-info-container address {
+    margin-left: 43px;
+}
+
+.post .post-img {
     width: 375px;
     height: 375px;
 }
+
+
+
+
+
+/* Style: add user info container styles*/
