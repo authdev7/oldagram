@@ -13,13 +13,16 @@ html {
 body {
     width: 375px;
     margin: 0 auto;
+    background-color: #EDEDED;
 }
 
 header {
     display: flex;
     flex-direction: row-reverse;
     justify-content: space-between;
+
     align-items: center;
+    background-color: #ffffff;
     border-bottom: 1px solid #C6C6C6;
 }
 
@@ -29,21 +32,29 @@ header {
     border-radius: 50%;
 }
 
-.logo {
-    width: 7.9375rem;
+header .avatar {
+    margin-right: 1rem;
 }
 
-main {
-    padding-top: 0.625rem;
+.logo {
+    width: 7.9375rem;
+    margin-left: 0.5rem;
 }
 
 .post {
+    margin-top: 1.5625rem;
+    background-color: #ffffff;
+    padding-top: 0.625rem;
+    padding-bottom: 1rem;
+}
 
+.post:first-of-type {
+    margin-top: 0;
 }
 
 .user-info-container .avatar {
     float: left;
-    margin-left: 3px;
+    margin-left: 0.55rem;
     margin-bottom: 11px;
 }
 
@@ -53,11 +64,12 @@ main {
 
 .user-info-container address {
     font-size: 0.75rem;
+    font-style: normal;
 }
 
 .user-info-container h2,
 .user-info-container address {
-    margin-left: 43px;
+    margin-left: 3rem;
 }
 
 .post .post-img {
@@ -65,8 +77,37 @@ main {
     height: 375px;
 }
 
+.post .heart,
+.post .comment,
+.post .share {
+    display: inline-block;
+    margin: 0.75rem 0.625rem 0.5rem;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+.post .heart:hover,
+.post .comment:hover,
+.post .share:hover {
+    opacity: 0.9;
+    text-shadow: 0 0 1px #888888;
+}
 
+.post .heart {
+    margin-left: 0.25rem;
+}
 
+.post .likes {
+    font-weight: 700;
+    margin-left: 0.5rem;
+    font-size: 0.8125rem;
+}
 
+.post .username {
+    font-weight: 700;
+    margin-right: 0.25rem;
+}
 
-/* Style: add user info container styles*/
+.post .comment-text {
+    margin-left: 0.55rem;
+    font-size: 0.775rem;
+}
