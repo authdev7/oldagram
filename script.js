@@ -2,6 +2,15 @@ import posts from './posts.js';
 
 const postsContainer = document.querySelector(".posts");
 
+
+function toggleLike(heartIcon, likes, likesPara) {
+    heartIcon.classList.contains("liked") ? likesPara.textContent = likes + " likes" : likesPara.textContent = likes + 1 + " likes"
+    heartIcon.classList.toggle("liked");
+    heartIcon.classList.toggle("fa-regular");
+    heartIcon.classList.toggle("fa-solid");
+
+}
+
 for (const post of posts) {
     const postContainer = document.createElement("article");
     const name = document.createElement("h2");
@@ -11,7 +20,7 @@ for (const post of posts) {
     const postImage = document.createElement("img");
     const comment = document.createElement("p");
     const likes = document.createElement("p");
-    const heartIcon  = document.createElement("i");
+    const heartIcon = document.createElement("i");
     const commentIcon = document.createElement("i");
     const shareIcon = document.createElement("i");
     const userInfoContainer = document.createElement("div");
@@ -22,7 +31,7 @@ for (const post of posts) {
     avatar.src = post.avatar;
     postImage.src = post.post;
     likes.textContent = post.likes + " likes";
-    
+
     avatar.classList.add("avatar");
     postImage.classList.add("post-img");
     userInfoContainer.classList.add("user-info-container");
@@ -36,10 +45,13 @@ for (const post of posts) {
     likes.classList.add("likes");
     comment.classList.add("comment-text");
     username.classList.add("username");
-    
+
     userInfoContainer.append(avatar, name, location);
     comment.append(username, post.comment);
-    postContainer.append( userInfoContainer, postImage, heartIcon, commentIcon, shareIcon, likes, comment);
+    postContainer.append(userInfoContainer, postImage, heartIcon, commentIcon, shareIcon, likes, comment);
     postsContainer.appendChild(postContainer);
+
+    heartIcon.addEventListener("click", () => toggleLike(heartIcon, post.likes, likes));
+    postImage.addEventListener("dblclick", () => toggleLike(heartIcon, post.likes, likes));
 }
 

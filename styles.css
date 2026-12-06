@@ -96,6 +96,10 @@ header .avatar {
     margin-left: 0.25rem;
 }
 
+.post .liked {
+    color: crimson;
+}
+
 .post .likes {
     font-weight: 700;
     margin-left: 0.5rem;
